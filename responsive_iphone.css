@@ -1,0 +1,176 @@
+/* ===== RESPONSIVE DESIGN - OPTIMIZED FOR IPHONE X/11 ===== */
+
+/* Base Mobile Styles (applies to all mobile devices) */
+@media (max-width: 768px) {
+    /* Base adjustments */
+    html {
+        font-size: 12px;
+        -webkit-text-size-adjust: 100%;
+    }
+    
+    body {
+        touch-action: manipulation;
+        overflow-x: hidden;
+    }
+    
+    /* Game container */
+    .game-container {
+        padding: 0.5rem;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    
+    /* Scene elements */
+    .scene-title {
+        font-size: 1.4rem !important;
+        margin: 0.5rem 0 1rem 0 !important;
+        line-height: 1.3 !important;
+        text-align: center;
+    }
+    
+    .scene-text {
+        font-size: 0.8rem !important;
+        line-height: 1.8 !important;
+        margin: 0.8rem 0 !important;
+        padding: 0 0.5rem;
+    }
+    
+    /* Choice buttons */
+    .choice-btn {
+        font-size: 0.75rem !important;
+        padding: 1rem 0.8rem !important;
+        margin: 0.5rem 0 !important;
+        line-height: 1.6 !important;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    /* Love meter */
+    .love-meter {
+        padding: 0.5rem !important;
+        margin: 0.5rem 0 !important;
+        position: fixed;
+        bottom: 0.5rem;
+        left: 0.5rem;
+        right: 0.5rem;
+        z-index: 100;
+    }
+    
+    .love-meter-text {
+        font-size: 0.7rem !important;
+    }
+    
+    /* Start screen */
+    #startScreen {
+        padding: 0.5rem;
+    }
+    
+    .main-title {
+        font-size: 1.8rem !important;
+        margin: 0.5rem 0 !important;
+        line-height: 1.2 !important;
+    }
+    
+    .subtitle {
+        font-size: 1rem !important;
+        margin: 0.5rem 0 !important;
+    }
+    
+    /* iPhone X/11/12/13 (Notch) specific */
+    @supports (padding: max(0px)) {
+        body {
+            padding-left: env(safe-area-inset-left);
+            padding-right: env(safe-area-inset-right);
+            padding-bottom: env(safe-area-inset-bottom);
+            padding-top: env(safe-area-inset-top);
+        }
+        
+        .game-container {
+            padding-left: max(0.5rem, env(safe-area-inset-left));
+            padding-right: max(0.5rem, env(safe-area-inset-right));
+            padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+        }
+    }
+    
+    /* iPhone X/11 (taller screens) */
+    @media (min-height: 800px) and (max-width: 500px) {
+        html {
+            font-size: 13px;
+        }
+        
+        .game-container {
+            padding: 0.5rem 0.8rem;
+        }
+        
+        .scene-title {
+            font-size: 1.5rem !important;
+            margin: 1rem 0 1.2rem 0 !important;
+        }
+        
+        .scene-text {
+            font-size: 0.85rem !important;
+            line-height: 1.9 !important;
+            margin: 1rem 0 !important;
+        }
+        
+        .choice-btn {
+            padding: 1.1rem 0.9rem !important;
+            margin: 0.6rem 0 !important;
+            font-size: 0.8rem !important;
+            line-height: 1.7 !important;
+        }
+        
+        .love-meter {
+            padding: 0.7rem !important;
+            left: 1rem;
+            right: 1rem;
+        }
+    }
+    
+    /* Small phones */
+    @media (max-width: 350px) {
+        html {
+            font-size: 11px;
+        }
+        
+        .scene-title {
+            font-size: 1.2rem !important;
+        }
+        
+        .choice-btn {
+            font-size: 0.7rem !important;
+            padding: 0.9rem 0.7rem !important;
+        }
+    }
+    
+    /* Landscape mode */
+    @media (max-height: 500px) and (orientation: landscape) {
+        .scene-title {
+            font-size: 1.1rem !important;
+            margin: 0.3rem 0 0.5rem 0 !important;
+        }
+        
+        .scene-text {
+            font-size: 0.7rem !important;
+            margin: 0.3rem 0 !important;
+            line-height: 1.6 !important;
+        }
+        
+        .choice-btn {
+            padding: 0.6rem 0.5rem !important;
+            margin: 0.3rem 0 !important;
+            font-size: 0.65rem !important;
+            line-height: 1.5 !important;
+        }
+        
+        .love-meter {
+            padding: 0.3rem !important;
+            position: fixed;
+            bottom: 0.3rem;
+            left: 0.3rem;
+            right: auto;
+            width: auto;
+        }
+    }
+}

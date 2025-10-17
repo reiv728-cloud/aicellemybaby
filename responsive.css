@@ -1,0 +1,116 @@
+/* ===== RESPONSIVE DESIGN ===== */
+/* Laptop Screens (1024px - 1366px) */
+@media (min-width: 1024px) and (max-width: 1366px) {
+    /* Base font size adjustment */
+    html {
+        font-size: 14px;
+    }
+    
+    /* Game container adjustments */
+    .game-container {
+        max-width: 95%;
+        padding: 1rem 0.5rem;
+    }
+    
+    /* Scene elements */
+    .scene-title {
+        font-size: 1.4rem !important;
+        margin-bottom: 1.2rem !important;
+    }
+    
+    .scene-text {
+        font-size: 0.8rem !important;
+        line-height: 2 !important;
+        margin-bottom: 1.5rem !important;
+    }
+    
+    /* Choice buttons */
+    .choice-btn {
+        font-size: 0.75rem !important;
+        padding: 1.2rem 1.5rem !important;
+        margin: 0.5rem 0 !important;
+        line-height: 1.8 !important;
+    }
+    
+    /* Love meter */
+    .love-meter {
+        padding: 0.8rem !important;
+    }
+    
+    .love-meter-text {
+        font-size: 0.7rem !important;
+    }
+    
+    /* Ending screen */
+    .ending-title {
+        font-size: 1.8rem !important;
+    }
+    
+    .ending-text {
+        font-size: 0.8rem !important;
+        line-height: 1.8 !important;
+    }
+    
+    /* Achievement items */
+    .achievement-item {
+        padding: 0.8rem !important;
+    }
+    
+    .achievement-title {
+        font-size: 0.7rem !important;
+    }
+    
+    .achievement-desc {
+        font-size: 0.65rem !important;
+    }
+    
+    /* Promise Tokens */
+    .promise-tokens h3 {
+        font-size: 0.85rem !important;
+    }
+    
+    .token-text {
+        font-size: 0.6rem !important;
+        line-height: 1.6 !important;
+    }
+    
+    /* Memories Counter */
+    .memories-counter h3 {
+        font-size: 0.85rem !important;
+    }
+    
+    .stat-text {
+        font-size: 0.55rem !important;
+        line-height: 1.6 !important;
+    }
+    
+    /* Secret Letter */
+    .secret-letter h3 {
+        font-size: 0.9rem !important;
+    }
+    
+    .letter-content {
+        font-size: 0.7rem !important;
+        line-height: 1.8 !important;
+    }
+    
+    /* Fortune Cookie */
+    .fortune-cookie h3 {
+        font-size: 0.9rem !important;
+    }
+    
+    .fortune-text {
+        font-size: 0.7rem !important;
+        line-height: 1.8 !important;
+    }
+}
+
+/* Tablets and Mobile */
+@media (max-width: 768px) {
+    /* Mobile styles will be added here as needed */
+    #startScreen {
+        padding: 1rem;
+    }
+    
+    /* Add more mobile styles below */
+}
